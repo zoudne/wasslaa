@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion"
 import { ImageTransformation } from "./image-transformation"
+import { ServicesMiniStrip } from "./services-mini-strip"
 
 export function HeroSection() {
   return (
@@ -38,6 +39,7 @@ export function HeroSection() {
       </div>
 
       <div className="container mx-auto relative z-10">
+        <ServicesMiniStrip />
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Text Content */}
           <motion.div
@@ -50,7 +52,7 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3 }}
-              className="text-4xl md:text-6xl font-black leading-tight text-balance"
+              className="typo-1 text-white"
             >
               منتجك حلو؟
               <br />
@@ -61,7 +63,7 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.4 }}
-              className="text-base md:text-lg text-white/90 leading-relaxed"
+              className="typo-3 text-white/90"
             >
               تصويرنا لمنتجاتك يخلّيك تقول: ليش ما صورت عندكم من قبل؟
             </motion.p>
@@ -74,13 +76,13 @@ export function HeroSection() {
             >
               <a
                 href="#contact"
-                className="bg-white text-[#7B2553] hover:bg-white/90 font-bold py-4 px-8 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl inline-block"
+                className="typo-3 inline-block rounded-full bg-white px-6 py-3 font-bold text-[#7B2553] shadow-lg transition-all duration-300 hover:bg-white/90 hover:shadow-xl"
               >
                 تواصل معنا
               </a>
               <a
                 href="#services"
-                className="bg-white/10 backdrop-blur-sm text-white hover:bg-white/20 font-bold py-4 px-8 rounded-full transition-all duration-300 border-2 border-white/30 inline-block"
+                className="typo-3 inline-block rounded-full border-2 border-white/30 bg-white/10 px-6 py-3 font-bold text-white backdrop-blur-sm transition-all duration-300 hover:bg-white/20"
               >
                 خدماتنا
               </a>

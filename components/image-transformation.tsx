@@ -50,7 +50,7 @@ export function ImageTransformation() {
           transition={{ duration: 1.2, ease: "easeInOut" }}
         >
           <Image src="/images/old-picture.jpg" alt="قبل التحسين" fill className="object-cover" priority />
-          <div className="absolute top-2 right-2 sm:top-4 sm:right-4 bg-black/60 text-white px-2 py-1 sm:px-4 sm:py-2 rounded-full text-xs sm:text-sm font-semibold">
+          <div className="typo-4 absolute right-2 top-2 rounded-full bg-black/60 px-2 py-1 font-semibold text-white sm:right-4 sm:top-4 sm:px-4 sm:py-2">
             قبل
           </div>
         </motion.div>
@@ -63,7 +63,7 @@ export function ImageTransformation() {
           transition={{ duration: 1.2, ease: "easeInOut" }}
         >
           <Image src="/images/new-picture.jpg" alt="بعد التحسين" fill className="object-cover" priority />
-          <div className="absolute top-2 right-2 sm:top-4 sm:right-4 bg-primary text-white px-2 py-1 sm:px-4 sm:py-2 rounded-full text-xs sm:text-sm font-semibold">
+          <div className="typo-4 absolute right-2 top-2 rounded-full bg-primary px-2 py-1 font-semibold text-white sm:right-4 sm:top-4 sm:px-4 sm:py-2">
             بعد
           </div>
         </motion.div>
@@ -72,7 +72,7 @@ export function ImageTransformation() {
       {/* Toggle Button */}
       <motion.button
         onClick={handleManualToggle}
-        className="mt-6 w-full bg-primary hover:bg-secondary text-white font-bold py-3 sm:py-4 px-6 sm:px-8 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl text-sm sm:text-base"
+        className="typo-3 mt-6 w-full rounded-full bg-primary px-4 py-2 font-bold text-white shadow-lg transition-all duration-300 hover:bg-secondary hover:shadow-xl sm:px-6 sm:py-3"
         whileHover={{ scale: 1.02 }}
         whileTap={{ scale: 0.98 }}
       >
@@ -82,7 +82,7 @@ export function ImageTransformation() {
       {/* Auto-play toggle button */}
       <button
         onClick={() => setIsAutoPlay((prev) => !prev)}
-        className="mt-3 w-full text-white text-xs sm:text-sm transition-colors"
+        className="typo-4 mt-3 w-full text-white transition-colors"
       >
         {isAutoPlay ? "⏸ إيقاف التشغيل التلقائي" : "▶ تشغيل تلقائي"}
       </button>

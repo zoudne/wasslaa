@@ -84,7 +84,7 @@ export function Header() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.1 * index }}
                   onClick={() => scrollToSection(item.id)}
-                  className={`transition-colors font-medium text-base ${
+                  className={`typo-3 font-medium transition-colors ${
                     isScrolled ? "text-foreground hover:text-primary" : "text-white hover:text-white/80"
                   }`}
                 >
@@ -94,7 +94,7 @@ export function Header() {
               <motion.div initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.4 }}>
                 <Button
                   onClick={() => scrollToSection("contact")}
-                  className={`font-bold transition-all ${
+                  className={`typo-3 font-bold transition-all ${
                     isScrolled ? "bg-primary hover:bg-primary/90 text-white" : "bg-white hover:bg-white/90 text-primary"
                   }`}
                 >
@@ -160,7 +160,7 @@ export function Header() {
                       animate={{ opacity: 1, x: 0 }}
                       transition={{ delay: 0.1 * index }}
                       onClick={() => scrollToSection(item.id)}
-                      className="block w-full text-right text-white hover:bg-white/10 transition-colors font-medium text-base md:text-lg py-4 px-4 rounded-lg"
+                      className="typo-3 block w-full rounded-lg px-3 py-3 text-right font-medium text-white transition-colors hover:bg-white/10"
                     >
                       {item.label}
                     </motion.button>
@@ -171,7 +171,7 @@ export function Header() {
                 <div className="p-6 border-t border-white/20">
                   <Button
                     onClick={() => scrollToSection("contact")}
-                    className="w-full bg-white hover:bg-white/90 text-primary font-bold text-base md:text-lg py-6"
+                    className="typo-3 w-full bg-white py-4 font-bold text-primary hover:bg-white/90"
                   >
                     احجز استشارة مجانية
                   </Button>

@@ -7,8 +7,8 @@ const contactInfo = [
   {
     icon: Phone,
     label: "الهاتف",
-    value: "67634966",
-    href: "tel:+96567634966",
+    value: "+96550958003",
+    href: "tel:+96550958003",
   },
   {
     icon: Mail,
@@ -41,8 +41,8 @@ export function ContactSection() {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
-          <h2 className="text-3xl md:text-5xl font-black text-foreground mb-6 text-balance">تواصل معنا</h2>
-          <p className="text-base md:text-lg text-muted-foreground leading-relaxed">منتجاتك تستاهل تصوير يبيّن قيمتها</p>
+          <h2 className="typo-1 text-foreground mb-6">تواصل معنا</h2>
+          <p className="typo-3 text-muted-foreground">منتجاتك تستاهل تصوير يبيّن قيمتها</p>
         </motion.div>
 
         <div className="grid md:grid-cols-2 gap-6">
@@ -63,8 +63,8 @@ export function ContactSection() {
                 <item.icon className="w-8 h-8 text-primary group-hover:text-white transition-colors" />
               </div>
               <div className="text-right">
-                <p className="text-sm text-muted-foreground mb-1">{item.label}</p>
-                <p className="text-base md:text-lg font-bold text-foreground">{item.value}</p>
+                <p className="typo-4 mb-1 text-muted-foreground">{item.label}</p>
+                <p className="typo-3 font-bold text-foreground">{item.value}</p>
               </div>
             </motion.a>
           ))}
@@ -77,13 +77,11 @@ export function ContactSection() {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="mt-16 text-center bg-gradient-to-br from-[#7B2553] to-[#A50E64] p-12 rounded-3xl shadow-2xl"
         >
-          <h3 className="text-2xl md:text-3xl font-black text-white mb-4 text-balance">
-            المنتج اللي نصوره غير، ينشهر أسرع
-          </h3>
-          <p className="text-base md:text-lg text-white/90 mb-8 leading-relaxed">نخلي زبونك يحب المنتج من أول نظرة</p>
+          <h3 className="typo-2 mb-4 font-black text-white">المنتج اللي نصوره غير، ينشهر أسرع</h3>
+          <p className="typo-3 mb-8 text-white/90">نخلي زبونك يحب المنتج من أول نظرة</p>
           <a
-            href="tel:+96567634966"
-            className="bg-white text-[#7B2553] hover:bg-white/90 font-bold py-4 px-10 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl inline-block"
+            href="tel:+96550958003"
+            className="typo-3 inline-block rounded-full bg-white px-7 py-3 font-bold text-[#7B2553] shadow-lg transition-all duration-300 hover:bg-white/90 hover:shadow-xl"
           >
             اتصل الآن
           </a>

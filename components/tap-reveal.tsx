@@ -32,7 +32,7 @@ export function TapReveal({ beforeImage, afterImage, beforeLabel = "قبل", aft
               transition={{ duration: 0.5 }}
             >
               <Image src={beforeImage || "/placeholder.svg"} alt={beforeLabel} fill className="object-cover" />
-              <div className="absolute top-2 right-2 sm:top-4 sm:right-4 bg-black/60 text-white px-2 py-1 sm:px-4 sm:py-2 rounded-full text-xs sm:text-sm font-semibold">
+              <div className="typo-4 absolute right-2 top-2 rounded-full bg-black/60 px-2 py-1 font-semibold text-white sm:right-4 sm:top-4 sm:px-4 sm:py-2">
                 {beforeLabel}
               </div>
             </motion.div>
@@ -46,7 +46,7 @@ export function TapReveal({ beforeImage, afterImage, beforeLabel = "قبل", aft
               transition={{ duration: 0.5 }}
             >
               <Image src={afterImage || "/placeholder.svg"} alt={afterLabel} fill className="object-cover" />
-              <div className="absolute top-2 right-2 sm:top-4 sm:right-4 bg-primary text-white px-2 py-1 sm:px-4 sm:py-2 rounded-full text-xs sm:text-sm font-semibold">
+              <div className="typo-4 absolute right-2 top-2 rounded-full bg-primary px-2 py-1 font-semibold text-white sm:right-4 sm:top-4 sm:px-4 sm:py-2">
                 {afterLabel}
               </div>
             </motion.div>
@@ -55,7 +55,7 @@ export function TapReveal({ beforeImage, afterImage, beforeLabel = "قبل", aft
 
         {/* Tap Instruction */}
         <motion.div
-          className="absolute bottom-2 left-1/2 -translate-x-1/2 bg-black/60 text-white px-4 py-2 sm:px-6 sm:py-3 rounded-full text-xs sm:text-sm font-semibold flex items-center gap-1.5 sm:gap-2"
+          className="typo-4 absolute bottom-2 left-1/2 flex -translate-x-1/2 items-center gap-1.5 rounded-full bg-black/60 px-3 py-1.5 font-semibold text-white sm:gap-2 sm:px-4 sm:py-2"
           animate={{ scale: [1, 1.05, 1] }}
           transition={{ duration: 2, repeat: Number.POSITIVE_INFINITY }}
         >

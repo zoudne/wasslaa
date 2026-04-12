@@ -119,6 +119,28 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground text-base leading-relaxed;
+  }
+}
+
+/**
+ * سلسلة طباعية موحّدة للموقع:
+ * typo-1 — عناوين رئيسية
+ * typo-2 — عناوين فرعية
+ * typo-3 — فقرات وجمل
+ * typo-4 — نص صغير جداً (تسميات، شارات، حقوق)
+ */
+@layer utilities {
+  .typo-1 {
+    @apply text-3xl font-black leading-[1.12] tracking-tight text-balance md:text-5xl;
+  }
+  .typo-2 {
+    @apply text-xl font-bold leading-snug md:text-2xl;
+  }
+  .typo-3 {
+    @apply text-base font-normal leading-relaxed;
+  }
+  .typo-4 {
+    @apply text-xs font-normal leading-normal;
   }
 }

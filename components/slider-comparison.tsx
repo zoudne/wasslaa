@@ -89,7 +89,7 @@ export function SliderComparison({
       {/* After Image (Background) */}
       <div className="absolute inset-0">
         <Image src={afterImage || "/placeholder.svg"} alt={afterLabel} fill className="object-cover" />
-        <div className="absolute top-2 left-2 sm:top-4 sm:left-4 bg-primary text-white px-2 py-1 sm:px-4 sm:py-2 rounded-full text-xs sm:text-sm font-semibold">
+        <div className="typo-4 absolute left-2 top-2 rounded-full bg-primary px-2 py-1 font-semibold text-white sm:left-4 sm:top-4 sm:px-4 sm:py-2">
           {afterLabel}
         </div>
       </div>
@@ -103,7 +103,7 @@ export function SliderComparison({
         }}
       >
         <Image src={beforeImage || "/placeholder.svg"} alt={beforeLabel} fill className="object-cover" />
-        <div className="absolute top-2 right-2 sm:top-4 sm:right-4 bg-black/60 text-white px-2 py-1 sm:px-4 sm:py-2 rounded-full text-xs sm:text-sm font-semibold">
+        <div className="typo-4 absolute right-2 top-2 rounded-full bg-black/60 px-2 py-1 font-semibold text-white sm:right-4 sm:top-4 sm:px-4 sm:py-2">
           {beforeLabel}
         </div>
       </div>
@@ -127,7 +127,7 @@ export function SliderComparison({
 
       {/* Instruction Text */}
       <motion.div
-        className="absolute bottom-2 left-1/2 -translate-x-1/2 bg-black/60 text-white px-3 py-1.5 sm:px-4 sm:py-2 rounded-full text-xs sm:text-sm"
+        className="typo-4 absolute bottom-2 left-1/2 -translate-x-1/2 rounded-full bg-black/60 px-3 py-1.5 text-white sm:px-4 sm:py-2"
         initial={{ opacity: 1 }}
         animate={{ opacity: isDragging ? 0 : 1 }}
       >

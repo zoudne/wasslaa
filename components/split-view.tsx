@@ -22,7 +22,7 @@ export function SplitView({ beforeImage, afterImage, beforeLabel = "قبل", aft
         transition={{ duration: 0.6 }}
       >
         <Image src={afterImage || "/placeholder.svg"} alt={afterLabel} fill className="object-cover" />
-        <div className="absolute top-2 right-2 sm:top-4 sm:right-4 bg-primary text-white px-2 py-1 sm:px-4 sm:py-2 rounded-full text-xs sm:text-sm font-semibold">
+        <div className="typo-4 absolute right-2 top-2 rounded-full bg-primary px-2 py-1 font-semibold text-white sm:right-4 sm:top-4 sm:px-4 sm:py-2">
           {afterLabel}
         </div>
         <motion.div
@@ -42,7 +42,7 @@ export function SplitView({ beforeImage, afterImage, beforeLabel = "قبل", aft
         transition={{ duration: 0.6, delay: 0.2 }}
       >
         <Image src={beforeImage || "/placeholder.svg"} alt={beforeLabel} fill className="object-cover" />
-        <div className="absolute top-2 right-2 sm:top-4 sm:right-4 bg-black/60 text-white px-2 py-1 sm:px-4 sm:py-2 rounded-full text-xs sm:text-sm font-semibold">
+        <div className="typo-4 absolute right-2 top-2 rounded-full bg-black/60 px-2 py-1 font-semibold text-white sm:right-4 sm:top-4 sm:px-4 sm:py-2">
           {beforeLabel}
         </div>
         <motion.div
